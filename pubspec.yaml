@@ -50,7 +50,7 @@ dependencies:
   flashy_tab_bar2: ^0.0.10
   flutter_launcher_icons: ^0.13.1
   connectivity_plus: ^5.0.2
-  cherry_toast: ^1.11.0
+
   quickalert: ^1.1.0
   flutter_upgrade_version: ^1.1.6
   package_info_plus: ^8.1.0
@@ -83,6 +83,7 @@ dependencies:
   permission_handler: ^11.3.1
   flutter_html: ^3.0.0-beta.2
   awesome_notifications: ^0.10.0
+  cherry_toast: ^1.12.0
 
 
 dev_dependencies:

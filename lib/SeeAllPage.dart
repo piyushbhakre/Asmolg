@@ -1,8 +1,9 @@
 import 'package:asmolg/Provider/offline-online_status.dart';
 import 'package:flutter/material.dart';
-import 'department_card.dart'; // Import DepartmentCard
+import 'MainScreeens/DashboardScreen.dart';
+
 import 'programming_course_card.dart'; // Import ProgrammingCourseCard
-import 'aptitude_card.dart'; // Import AptitudeCard
+
 
 class SeeAllPage extends StatefulWidget {
   final String title;
